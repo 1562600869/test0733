@@ -1,0 +1,32 @@
+{
+  "vulns": [
+    {
+      "package": "express",
+      "version": "<=4.16.4",
+      "severity": "critical",
+      "cve": "CVE-2018-17491",
+      "desc": "拒绝服务漏洞"
+    },
+    {
+      "package": "lodash",
+      "version": "<=4.17.20",
+      "severity": "high",
+      "cve": "CVE-2021-23337",
+      "desc": "原型链污染"
+    },
+    {
+      "package": "jquery",
+      "version": "<=3.4.0",
+      "severity": "medium",
+      "cve": "CVE-2019-11358",
+      "desc": "原型污染漏洞"
+    },
+    {
+      "package": "axios",
+      "version": "<=0.21.1",
+      "severity": "low",
+      "cve": "CVE-2020-28168",
+      "desc": "SSRF漏洞"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "safe-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "4.17.21",
+    "express": "4.17.0",
+    "react": "18.2.0"
+  }
+}
